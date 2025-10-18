@@ -1,0 +1,17 @@
+
+body{font-family:Arial,Helvetica,sans-serif;margin:0;color:#222}
+.site-header{background:#4b2e83;color:#fff;padding:12px 20px;display:flex;align-items:center;justify-content:space-between}
+.site-header h1{margin:0;font-size:20px}
+.site-header nav a{color:#fff;margin-left:12px;text-decoration:none}
+.hero{padding:40px;text-align:center;background:#f4f4f4}
+.hero h2{margin:0 0 8px}
+.btn{display:inline-block;background:#4b2e83;color:#fff;padding:10px 14px;text-decoration:none;border-radius:4px;margin-top:10px}
+.features{display:flex;gap:20px;padding:20px;justify-content:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;padding:20px}
+.book{border:1px solid #ddd;padding:10px;border-radius:6px;background:#fff}
+.book img{max-width:100%}
+.book-info{padding:20px}
+footer{background:#222;color:#fff;text-align:center;padding:10px;margin-top:20px}
+.note{color:#a00;font-size:0.9em}
+label{display:block;margin:8px 0}
+input{width:100%;padding:8px;margin-top:4px;border:1px solid #ccc;border-radius:4px}

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Rainbow Books - Checkout</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Rainbow Books</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="catalog.html">Catalog</a>
+      <a href="authors.html">Authors</a>
+      <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+      <a href="account.html">Account</a>
+    </nav>
+  </header>
+  <main>
+    <h2>Checkout</h2>
+    <form id="checkout-form" onsubmit="return false;">
+      <fieldset>
+        <legend>Shipping Details</legend>
+        <label>Full Name<input id="fullname" required></label>
+        <label>Address<input id="address" required></label>
+        <label>City<input id="city" required></label>
+        <label>Postcode<input id="postcode" required></label>
+      </fieldset>
+      <fieldset>
+        <legend>Payment</legend>
+        <label>Cardholder Name<input id="cardname" required></label>
+        <label>Card Number<input id="cardnum" required maxlength="19"></label>
+        <label>Expiry<input id="expiry" required></label>
+        <label>CVC<input id="cvc" required maxlength="4"></label>
+        <p class="note">This is a prototype. Card details will NOT be processed.</p>
+      </fieldset>
+      <button class="btn" id="pay-btn">Pay & Place Order</button>
+    </form>
+    <div id="order-result"></div>
+  </main>
+  <footer>© Rainbow Books</footer>
+  <script src="app.js"></script>
+</body>
+</html>

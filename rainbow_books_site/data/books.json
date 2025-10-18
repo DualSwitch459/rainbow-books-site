@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "The Long Rainbow",
+    "author": "Veronica Watson",
+    "price": 24.95,
+    "desc": "A novel of journeys."
+  },
+  {
+    "id": 2,
+    "title": "Paper Cities",
+    "author": "Jonathan Croft",
+    "price": 19.95,
+    "desc": "Essays on urban life."
+  },
+  {
+    "id": 3,
+    "title": "Children of Gold",
+    "author": "Various",
+    "price": 14.95,
+    "desc": "Children's stories."
+  }
+]
